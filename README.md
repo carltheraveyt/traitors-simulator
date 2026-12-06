@@ -6,11 +6,11 @@ A working, original social-deduction season simulator. Build a cast, upload and 
 
 ## Run on your computer
 
-Install Node.js 22 or later. There are no third-party packages to install and no build step.
+Clone this repository or extract the source archive, then install Node.js 22 or later. There are no third-party packages to install and no build step.
 
 For a quick Windows start, double-click **Start Simulator.cmd** and keep its window open while playing. Open [http://127.0.0.1:3000](http://127.0.0.1:3000). For development in VS Code:
 
-1. In VS Code, choose **File → Open Folder** and open `C:\Users\Carl\Desktop\Traitors Simulator`.
+1. In VS Code, choose **File → Open Folder** and open the cloned or extracted project folder containing `package.json`.
 2. Open the terminal in that folder.
 3. Run:
 
@@ -68,4 +68,4 @@ This version runs a season with simulated contestants and host-controlled progre
 
 Host this version as a **single Node process with durable private storage**, behind HTTPS. Static-only hosting cannot keep roles secret. The deployment guide includes a Docker option and Render configuration, plus the next steps for accounts and a database.
 
-For Pterodactyl, use the dedicated **Traitors-Simulator-Pterodactyl.zip** and [Pterodactyl setup guide](PTERODACTYL-SETUP.md). Its root `index.js` automatically uses the allocation and container bind address. Desktop `npm start` remains localhost-only; `npm run start:pterodactyl` selects the hosting entry point.
+For Pterodactyl, upload the source files from your checkout and follow the [Pterodactyl setup guide](PTERODACTYL-SETUP.md). Run `node index.js` or `npm run start:pterodactyl` from the server root; `index.js` automatically uses the allocation and container bind address. Ordinary source `npm start` remains localhost-only. If you already have a dedicated **Traitors-Simulator-Pterodactyl.zip** export, you can upload and unarchive that instead.
